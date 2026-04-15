@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#FFA726</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="chip_background">#4D1565C0</color>
+
+    <!-- Colores de fondo por tipo de clima -->
+    <color name="bg_sunny_start">#FF8F00</color>
+    <color name="bg_sunny_end">#FFA000</color>
+    <color name="bg_cloudy_start">#546E7A</color>
+    <color name="bg_cloudy_end">#78909C</color>
+    <color name="bg_rainy_start">#1A237E</color>
+    <color name="bg_rainy_end">#283593</color>
+    <color name="bg_storm_start">#212121</color>
+    <color name="bg_storm_end">#37474F</color>
+    <color name="bg_snow_start">#B3E5FC</color>
+    <color name="bg_snow_end">#E1F5FE</color>
+    <color name="bg_default_start">#1565C0</color>
+    <color name="bg_default_end">#1976D2</color>
+</resources>

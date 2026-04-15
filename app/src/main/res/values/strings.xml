@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="hint_city_name">Nombre de la ciudad</string>
+    <string name="btn_search">Consultar Clima</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_empty_city">Por favor ingresa el nombre de una ciudad</string>
+    <string name="popular_cities">Ciudades populares:</string>
+</resources>
